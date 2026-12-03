@@ -86,11 +86,6 @@ The app is deployed on Vercel from a fork that mirrors `main`, and it rebuilds a
 
 `vercel.json` and `public/_redirects` send every URL to `index.html`, so refreshing a page such as `/tasks` works on Vercel and Netlify.
 
-## Docs
-
-- [Manual test checklist](docs/TEST_CHECKLIST.md)
-- [Project report](docs/REPORT.md)
-
 ## Team
 
 | Person                   | Responsibility                                                                                     |
